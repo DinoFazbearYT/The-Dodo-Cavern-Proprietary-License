@@ -1,0 +1,16 @@
+The Dodo Cavern Proprietary License
+Version 1.0
+
+Copyright (c) the respective copyright holders identified on the official Project distribution page. All rights reserved.
+
+Subject to the terms of this License, permission is hereby granted to any person lawfully obtaining an authorized copy of the Project to install and use that copy for its intended purpose, including singleplayer and multiplayer gameplay, and to create and distribute recordings and screenshots of ordinary gameplay. Permission is also granted to reference authorized downloads in modpacks and to develop independent addons using public interfaces, without reproducing protected Project materials.
+
+Except as expressly permitted herein or by prior written permission of the applicable copyright holders, no permission is granted to reproduce, modify, adapt, translate, port, distribute, sublicense, sell, or create derivative works of the Project or any portion thereof. This restriction applies to source and object code, models, textures, animations, audio, artwork, data, documentation, and other copyrightable materials, including conversions to Minecraft: Bedrock Edition or other versions, loaders, platforms, or games. Attribution does not constitute permission.
+
+Except to the extent expressly permitted by applicable law, no permission is granted to reverse engineer, decompile, disassemble, decrypt, or circumvent technical protection measures for the purpose of unauthorized extraction or reuse. The foregoing restrictions apply equally to manual, automated, and artificial intelligence-assisted activities, including unauthorized extraction, conversion, reproduction, and use of protected materials as training data. No license to such uses is granted by making the Project available for download.
+
+Copyright and other proprietary notices shall not be removed or altered. No rights to trademarks or branding are granted. Third-party materials remain subject to their respective licenses; nothing herein supersedes those licenses or restricts rights that cannot lawfully be restricted. Ownership remains with the respective copyright holders.
+
+Any permission granted under this License terminates upon material breach, to the extent permitted by law. All rights not expressly granted herein are reserved.
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE PROJECT OR THE USE OR OTHER DEALINGS IN THE PROJECT, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
